@@ -57,7 +57,7 @@ tr.pick { cursor:pointer; } tr.pick:hover { background:#f0f4f8; } tr.cur { backg
 .note { color:var(--sub); font-size:12px; }
 .diff b { font-weight:600; }
 header { position:relative; }
-.author { position:absolute; right:0; top:4px; color:var(--sub); font-size:12px; }
+.author { position:absolute; right:22px; top:16px; color:var(--sub); font-size:12px; }
 .mark { position:fixed; right:12px; bottom:8px; color:#9aa5b1; font-size:11px; pointer-events:none; z-index:10; }
 </style>
 </head>
