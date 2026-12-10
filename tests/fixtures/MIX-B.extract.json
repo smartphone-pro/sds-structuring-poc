@@ -1,0 +1,278 @@
+{
+  "sections": [
+    {
+      "number": 1,
+      "title_in_document": "製品及び会社情報",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 2,
+      "title_in_document": "危険有害性の要約",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 3,
+      "title_in_document": "組成・成分情報",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 4,
+      "title_in_document": "応急措置",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 5,
+      "title_in_document": "火災時の措置",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 6,
+      "title_in_document": "漏出時の措置",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 7,
+      "title_in_document": "取扱い及び保管上の注意",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 8,
+      "title_in_document": "ばく露防止及び保護措置",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 9,
+      "title_in_document": "物理的及び化学的性質",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 10,
+      "title_in_document": "安定性及び反応性",
+      "present": true,
+      "page": 1
+    },
+    {
+      "number": 11,
+      "title_in_document": "有害性情報",
+      "present": true,
+      "page": 2
+    },
+    {
+      "number": 12,
+      "title_in_document": null,
+      "present": false,
+      "page": null
+    },
+    {
+      "number": 13,
+      "title_in_document": "廃棄上の注意",
+      "present": true,
+      "page": 2
+    },
+    {
+      "number": 14,
+      "title_in_document": "輸送上の注意",
+      "present": true,
+      "page": 2
+    },
+    {
+      "number": 15,
+      "title_in_document": "適用法令",
+      "present": true,
+      "page": 2
+    },
+    {
+      "number": 16,
+      "title_in_document": "その他の情報",
+      "present": true,
+      "page": 2
+    }
+  ],
+  "identification": {
+    "product_name": {
+      "value": "テストクリーンAL-5",
+      "evidence": "製品名はテストクリーンAL-5で",
+      "page": 1
+    },
+    "supplier": {
+      "value": "架空ケミカル試験所",
+      "evidence": "供給者は架空ケミカル試験所",
+      "page": 1
+    },
+    "recommended_use": {
+      "value": "工業用のアルカリ洗浄剤",
+      "evidence": "工業用のアルカリ洗浄剤として使用する",
+      "page": 1
+    }
+  },
+  "hazards": {
+    "ghs_classifications": [
+      {
+        "hazard_class": "皮膚腐食性/刺激性",
+        "category": "区分1",
+        "evidence": "皮膚腐食性/刺激性が区分1",
+        "page": 1
+      },
+      {
+        "hazard_class": "眼に対する重篤な損傷性/眼刺激性",
+        "category": "区分1",
+        "evidence": "眼に対する重篤な損傷性/眼刺激性が区分1",
+        "page": 1
+      },
+      {
+        "hazard_class": "水生環境有害性短期(急性)",
+        "category": "区分3",
+        "evidence": "水生環境有害性短期(急性)が区分3",
+        "page": 1
+      }
+    ],
+    "signal_word": {
+      "value": "危険",
+      "evidence": "注意喚起語は「危険」",
+      "page": 1
+    },
+    "pictograms": [
+      "腐食性"
+    ],
+    "hazard_statements": [
+      "重篤な皮膚の薬傷及び眼の損傷",
+      "水生生物に有害"
+    ]
+  },
+  "composition": {
+    "substance_or_mixture": {
+      "value": "混合物",
+      "evidence": "本製品は混合物である",
+      "page": 1
+    },
+    "components": [
+      {
+        "name": "水酸化ナトリウム",
+        "cas_number": "1310-73-2",
+        "concentration_text": "1~5%",
+        "conc_min": 1,
+        "conc_max": 5,
+        "kashinho_no": "(1)-410",
+        "anei_no": null,
+        "evidence": "水酸化ナトリウム(CAS1310-73-2)を1~5%",
+        "page": 1
+      },
+      {
+        "name": "2-アミノエタノール",
+        "cas_number": "141-43-6",
+        "concentration_text": "1~3%",
+        "conc_min": 1,
+        "conc_max": 3,
+        "kashinho_no": "(2)-301",
+        "anei_no": null,
+        "evidence": "2-アミノエタノール(CAS141-43-6)を1~3%",
+        "page": 1
+      },
+      {
+        "name": "ポリオキシエチレンアルキルエーテル",
+        "cas_number": "9002-92-0",
+        "concentration_text": "5~10%",
+        "conc_min": 5,
+        "conc_max": 10,
+        "kashinho_no": null,
+        "anei_no": null,
+        "evidence": "ポリオキシエチレンアルキルエーテル(CAS9002-92-0)を5~10%",
+        "page": 1
+      },
+      {
+        "name": "水",
+        "cas_number": "7732-18-5",
+        "concentration_text": "残部",
+        "conc_min": null,
+        "conc_max": null,
+        "kashinho_no": null,
+        "anei_no": null,
+        "evidence": "残部は水(CAS7732-18-5)である",
+        "page": 1
+      }
+    ]
+  },
+  "properties": {
+    "physical_state": {
+      "value": "液体",
+      "evidence": "無色~微黄色の液体",
+      "page": 1
+    },
+    "flash_point": {
+      "value": "なし",
+      "evidence": "引火点はなし",
+      "page": 1
+    }
+  },
+  "transport": {
+    "un_number": {
+      "value": "1719",
+      "evidence": "国連番号は1719",
+      "page": 2
+    },
+    "un_class": {
+      "value": "8",
+      "evidence": "国連分類は8",
+      "page": 2
+    },
+    "packing_group": {
+      "value": "II",
+      "evidence": "容器等級はII",
+      "page": 2
+    }
+  },
+  "regulations": [
+    {
+      "law": "労働安全衛生法",
+      "category": "名称等を表示すべき危険物及び有害物、名称等を通知すべき危険物及び有害物",
+      "applicable": true,
+      "evidence": "労働安全衛生法では、名称等を表示すべき危険物及び有害物",
+      "page": 2
+    },
+    {
+      "law": "毒物及び劇物取締法",
+      "category": "該当しない",
+      "applicable": false,
+      "evidence": "毒物及び劇物取締法、化学物質排出把握管理促進法(PRTR法)はいずれも該当しない",
+      "page": 2
+    },
+    {
+      "law": "化学物質排出把握管理促進法(PRTR法)",
+      "category": "該当しない",
+      "applicable": false,
+      "evidence": "毒物及び劇物取締法、化学物質排出把握管理促進法(PRTR法)はいずれも該当しない",
+      "page": 2
+    },
+    {
+      "law": "船舶安全法",
+      "category": "腐食性物質",
+      "applicable": true,
+      "evidence": "船舶安全法の腐食性物質",
+      "page": 2
+    },
+    {
+      "law": "航空法",
+      "category": "腐食性物質",
+      "applicable": true,
+      "evidence": "航空法の腐食性物質",
+      "page": 2
+    }
+  ],
+  "other_sections": [
+    {
+      "number": 4,
+      "summary": "眼に入った場合は水で洗い医師の診察を受ける",
+      "evidence": "眼に入った場合は、水で数分間注意深く洗い、直ちに医師の診察を受ける。",
+      "page": 1
+    }
+  ]
+}

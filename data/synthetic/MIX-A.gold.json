@@ -1,0 +1,117 @@
+{
+  "sections_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "product_name": "テストコート TC-200 シンナー",
+  "signal_word": "危険",
+  "ghs_classifications": [
+    {
+      "hazard_class": "引火性液体",
+      "category": "区分2"
+    },
+    {
+      "hazard_class": "急性毒性（吸入：蒸気）",
+      "category": "区分4"
+    },
+    {
+      "hazard_class": "眼に対する重篤な損傷性又は眼刺激性",
+      "category": "区分2A"
+    },
+    {
+      "hazard_class": "生殖毒性",
+      "category": "区分1B"
+    },
+    {
+      "hazard_class": "特定標的臓器毒性（単回ばく露）",
+      "category": "区分1（中枢神経系）、区分3（麻酔作用）"
+    },
+    {
+      "hazard_class": "吸引性呼吸器有害性",
+      "category": "区分1"
+    }
+  ],
+  "components": [
+    {
+      "name": "トルエン",
+      "cas_number": "108-88-3",
+      "cas_numbers": [
+        "108-88-3"
+      ],
+      "concentration_text": "30～40",
+      "kashinho_no": "(3)-2",
+      "anei_no": "既存"
+    },
+    {
+      "name": "アクリル樹脂",
+      "cas_number": null,
+      "cas_numbers": [],
+      "concentration_text": "25～35",
+      "kashinho_no": null,
+      "anei_no": null
+    },
+    {
+      "name": "酢酸エチル",
+      "cas_number": "141-78-6",
+      "cas_numbers": [
+        "141-78-6"
+      ],
+      "concentration_text": "20～30",
+      "kashinho_no": "(2)-726",
+      "anei_no": "既存"
+    },
+    {
+      "name": "メタノール",
+      "cas_number": "67-56-1",
+      "cas_numbers": [
+        "67-56-1"
+      ],
+      "concentration_text": "5～10",
+      "kashinho_no": "(2)-201",
+      "anei_no": "既存"
+    }
+  ],
+  "flash_point": "4℃（密閉式）",
+  "un_number": "1263",
+  "regulations": [
+    {
+      "law": "労働安全衛生法",
+      "category": "第2種有機溶剤等、名称等を表示すべき危険物及び有害物、名称等を通知すべき危険物及び有害物"
+    },
+    {
+      "law": "消防法",
+      "category": "第4類引火性液体、第一石油類非水溶性液体"
+    },
+    {
+      "law": "毒物及び劇物取締法",
+      "category": "劇物"
+    },
+    {
+      "law": "化学物質排出把握管理促進法（PRTR法）",
+      "category": "第1種指定化学物質（トルエン）"
+    },
+    {
+      "law": "船舶安全法",
+      "category": "引火性液体類"
+    },
+    {
+      "law": "航空法",
+      "category": "引火性液体"
+    }
+  ],
+  "_note": "架空のテスト用データ。水質汚濁防止法は「該当しない」のため正解に含めない。"
+}

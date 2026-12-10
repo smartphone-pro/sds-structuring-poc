@@ -1,0 +1,399 @@
+{
+  "$defs": {
+    "field": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "文書に書かれている値。記載がなければ null"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "値の根拠となる原文の連続した一部を、そのまま写したもの（要約・言い換え不可）。値がなければ null"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "根拠があるページ番号（<<<PAGE n>>> の n）"
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "page"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "sections": {
+      "type": "array",
+      "description": "JIS Z 7253 の16項目それぞれが文書にあるか。1から16まで必ず16件",
+      "items": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "integer"
+          },
+          "title_in_document": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "文書上の見出し。項目がなければ null"
+          },
+          "present": {
+            "type": "boolean"
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "number",
+          "title_in_document",
+          "present",
+          "page"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "identification": {
+      "type": "object",
+      "properties": {
+        "product_name": {
+          "$ref": "#/$defs/field"
+        },
+        "supplier": {
+          "$ref": "#/$defs/field"
+        },
+        "recommended_use": {
+          "$ref": "#/$defs/field"
+        }
+      },
+      "required": [
+        "product_name",
+        "supplier",
+        "recommended_use"
+      ],
+      "additionalProperties": false
+    },
+    "hazards": {
+      "type": "object",
+      "properties": {
+        "ghs_classifications": {
+          "type": "array",
+          "description": "区分が付いている分類だけ。区分外・分類できない・分類対象外は含めない",
+          "items": {
+            "type": "object",
+            "properties": {
+              "hazard_class": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "description": "例: 区分2、区分1（中枢神経系）"
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "hazard_class",
+              "category",
+              "evidence",
+              "page"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "signal_word": {
+          "$ref": "#/$defs/field"
+        },
+        "pictograms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "絵表示の名称（炎、腐食性 など）"
+        },
+        "hazard_statements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "ghs_classifications",
+        "signal_word",
+        "pictograms",
+        "hazard_statements"
+      ],
+      "additionalProperties": false
+    },
+    "composition": {
+      "type": "object",
+      "properties": {
+        "substance_or_mixture": {
+          "$ref": "#/$defs/field"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "cas_number": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "原文どおり。誤りに見えても直さない。非公開・記載なしは null"
+              },
+              "concentration_text": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "含有量の原文表記"
+              },
+              "conc_min": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "含有量の下限（%）。不明は null"
+              },
+              "conc_max": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "含有量の上限（%）。不明は null"
+              },
+              "kashinho_no": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "anei_no": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "name",
+              "cas_number",
+              "concentration_text",
+              "conc_min",
+              "conc_max",
+              "kashinho_no",
+              "anei_no",
+              "evidence",
+              "page"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "substance_or_mixture",
+        "components"
+      ],
+      "additionalProperties": false
+    },
+    "properties": {
+      "type": "object",
+      "properties": {
+        "physical_state": {
+          "$ref": "#/$defs/field"
+        },
+        "flash_point": {
+          "$ref": "#/$defs/field"
+        }
+      },
+      "required": [
+        "physical_state",
+        "flash_point"
+      ],
+      "additionalProperties": false
+    },
+    "transport": {
+      "type": "object",
+      "properties": {
+        "un_number": {
+          "$ref": "#/$defs/field"
+        },
+        "un_class": {
+          "$ref": "#/$defs/field"
+        },
+        "packing_group": {
+          "$ref": "#/$defs/field"
+        }
+      },
+      "required": [
+        "un_number",
+        "un_class",
+        "packing_group"
+      ],
+      "additionalProperties": false
+    },
+    "regulations": {
+      "type": "array",
+      "description": "第15項に挙がっている法令すべて",
+      "items": {
+        "type": "object",
+        "properties": {
+          "law": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "applicable": {
+            "type": "boolean",
+            "description": "「該当しない」等と書かれていれば false"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "law",
+          "category",
+          "applicable",
+          "evidence",
+          "page"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "other_sections": {
+      "type": "array",
+      "description": "第4〜8・10〜13・16項の要点（1文）",
+      "items": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "integer"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "evidence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "number",
+          "summary",
+          "evidence",
+          "page"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "sections",
+    "identification",
+    "hazards",
+    "composition",
+    "properties",
+    "transport",
+    "regulations",
+    "other_sections"
+  ],
+  "additionalProperties": false
+}

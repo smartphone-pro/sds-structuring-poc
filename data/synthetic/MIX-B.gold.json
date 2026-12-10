@@ -1,0 +1,98 @@
+{
+  "sections_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16
+  ],
+  "product_name": "テストクリーン AL-5",
+  "signal_word": "危険",
+  "ghs_classifications": [
+    {
+      "hazard_class": "皮膚腐食性／刺激性",
+      "category": "区分1"
+    },
+    {
+      "hazard_class": "眼に対する重篤な損傷性／眼刺激性",
+      "category": "区分1"
+    },
+    {
+      "hazard_class": "水生環境有害性 短期（急性）",
+      "category": "区分3"
+    }
+  ],
+  "components": [
+    {
+      "name": "水酸化ナトリウム",
+      "cas_number": "1310-73-2",
+      "cas_numbers": [
+        "1310-73-2"
+      ],
+      "concentration_text": "1～5％",
+      "kashinho_no": "(1)-410",
+      "anei_no": null
+    },
+    {
+      "name": "2-アミノエタノール",
+      "cas_number": "141-43-6",
+      "cas_numbers": [
+        "141-43-6"
+      ],
+      "concentration_text": "1～3％",
+      "kashinho_no": "(2)-301",
+      "anei_no": null
+    },
+    {
+      "name": "ポリオキシエチレンアルキルエーテル",
+      "cas_number": "9002-92-0",
+      "cas_numbers": [
+        "9002-92-0"
+      ],
+      "concentration_text": "5～10％",
+      "kashinho_no": null,
+      "anei_no": null
+    },
+    {
+      "name": "水",
+      "cas_number": "7732-18-5",
+      "cas_numbers": [
+        "7732-18-5"
+      ],
+      "concentration_text": "残部",
+      "kashinho_no": null,
+      "anei_no": null
+    }
+  ],
+  "flash_point": "なし",
+  "un_number": "1719",
+  "regulations": [
+    {
+      "law": "労働安全衛生法",
+      "category": "名称等を表示すべき危険物及び有害物、名称等を通知すべき危険物及び有害物"
+    },
+    {
+      "law": "船舶安全法",
+      "category": "腐食性物質"
+    },
+    {
+      "law": "航空法",
+      "category": "腐食性物質"
+    }
+  ],
+  "_note": "架空のテスト用データ。意図的な不備：第12項の欠落、2-アミノエタノールのCAS番号の誤記（141-43-6、正しくは141-43-5）。抽出は原文どおりが正解で、不備は検証器が検出すべきもの。",
+  "_expected_flags": [
+    "section_missing:12",
+    "cas_checkdigit:141-43-6"
+  ]
+}

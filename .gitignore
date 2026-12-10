@@ -1,0 +1,12 @@
+# 原本（モデルSDS）とそこから作ったファイルは再配布しない。各自 run.py prepare で取得する
+data/raw/
+data/pdf/
+data/text/
+data/gold/*.json
+!data/gold/.keep
+out/
+.venv/
+__pycache__/
+.env
+.pytest_cache/
+.DS_Store
