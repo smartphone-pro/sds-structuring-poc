@@ -56,6 +56,9 @@ tr.pick { cursor:pointer; } tr.pick:hover { background:#f0f4f8; } tr.cur { backg
 .pg { color:#9aa5b1; font-size:11px; display:block; margin:8px 0 2px; border-top:1px solid var(--line); padding-top:4px; }
 .note { color:var(--sub); font-size:12px; }
 .diff b { font-weight:600; }
+header { position:relative; }
+.author { position:absolute; right:0; top:4px; color:var(--sub); font-size:12px; }
+.mark { position:fixed; right:12px; bottom:8px; color:#9aa5b1; font-size:11px; pointer-events:none; z-index:10; }
 </style>
 </head>
 <body>
@@ -63,6 +66,7 @@ tr.pick { cursor:pointer; } tr.pick:hover { background:#f0f4f8; } tr.cur { backg
   <h1>SDS構造化PoC 検証レポート</h1>
   <div class="meta" id="meta"></div>
 </header>
+<div id="authorMark"></div>
 <main>
   <div class="kpis" id="kpis"></div>
   <div class="grid2">
@@ -83,6 +87,13 @@ const D = JSON.parse(document.getElementById('data').textContent);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pct = (a,b) => b ? Math.round(a*1000/b)/10 + '%' : '-';
 const S = D.summary, A = S.accuracy;
+// 作成者の表示は --author を指定したときだけ（公開リポジトリには名前を入れない）
+if (D.author) {
+  const ym = S.generated_at.slice(0,7).split('-');
+  document.querySelector('header').insertAdjacentHTML('beforeend', `<div class="author">作成：${esc(D.author)}</div>`);
+  document.getElementById('authorMark').outerHTML =
+    `<div class="mark">SDS構造化PoC／作成：${esc(D.author)}／${ym[0]}年${Number(ym[1])}月</div>`;
+}
 // claude-opus-5-5 → Claude Opus 5.5
 const modelName = m => m.replace(/^claude-([a-z]+)-(\d+)-(\d+)$/, (_, f, a, b) => `Claude ${f[0].toUpperCase()}${f.slice(1)} ${a}.${b}`);
 
@@ -217,6 +228,7 @@ show(D.docs[0].id);
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", default="run1")
+    ap.add_argument("--author", default=None, help="レポートに表示する作成者名（省略時は表示しない）")
     args = ap.parse_args()
     ev_dir = OUT / "eval" / args.run
     summary = read_json(ev_dir / "summary.json")
@@ -245,7 +257,7 @@ def main() -> None:
             "pages": load_pages(sid) if synthetic else None,
             "note": gold_note,
         })
-    data = {"summary": summary, "docs": docs, "model": model, "backend": backend, "counts": counts}
+    data = {"summary": summary, "docs": docs, "model": model, "backend": backend, "counts": counts, "author": args.author}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     out = OUT / "report.html" if args.run != "fixture" else OUT / "report_fixture.html"
     out.write_text(TEMPLATE.replace("__DATA__", payload), encoding="utf-8")
