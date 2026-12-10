@@ -2,7 +2,7 @@
 name = "sds-poc"
 version = "0.1.0"
 description = "SDS（安全データシート）構造化と品質検証のPoC"
-readme = "README.txt"
+readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.18.0",

@@ -56,18 +56,13 @@ tr.pick { cursor:pointer; } tr.pick:hover { background:#f0f4f8; } tr.cur { backg
 .pg { color:#9aa5b1; font-size:11px; display:block; margin:8px 0 2px; border-top:1px solid var(--line); padding-top:4px; }
 .note { color:var(--sub); font-size:12px; }
 .diff b { font-weight:600; }
-header { position:relative; }
-.author { position:absolute; right:0; top:4px; color:var(--sub); font-size:12px; }
-.mark { position:fixed; right:12px; bottom:8px; color:#9aa5b1; font-size:11px; pointer-events:none; z-index:10; }
 </style>
 </head>
 <body>
 <header>
   <h1>SDS構造化PoC 検証レポート</h1>
-  <div class="author">作成：宋 明宇</div>
   <div class="meta" id="meta"></div>
 </header>
-<div class="mark">SDS構造化PoC／作成：宋 明宇／2026年12月</div>
 <main>
   <div class="kpis" id="kpis"></div>
   <div class="grid2">
